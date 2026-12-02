@@ -1,21 +1,13 @@
-# 💶 Euro-Umrechner
+# Euro-Umrechner
 
-Schneller Währungsrechner als einzelne HTML-Datei – ohne Installation, auch offline nutzbar.
+Einfache Währungs-Umrechner-App (eine einzige HTML-Datei, ohne externe Bibliotheken).
+
+**Live:** https://majeson5070.github.io/euro-umrechner/
 
 ## Funktionen
-- Umrechnen zwischen Euro (EUR), Pfund (GBP), US-Dollar (USD), Koreanischem Won (KRW) und Ghanaischem Cedi (GHS)
-- Frei wählbare Ausgangswährung
-- Quick-Buttons für häufige Beträge (1, 5, 10, 20, 50, 100)
-- Eigenes Verlauf-Sheet (Tab-Button): Kurs-Entwicklung des letzten Jahres pro Währung als Chart
-- Euro-Stärke-Index: Durchschnitt aller vier Kurse, normiert auf 100 = Dezember 2025
-- Kurse manuell anpassbar
-- Anzeige des Gültigkeitsdatums der Kurse
 
-## Nutzung
-Einfach `index.html` im Browser öffnen (Desktop oder Handy).
+- **Umrechner:** Euro, Britisches Pfund, US-Dollar, Koreanischer Won und Ghanaianischer Cedi umrechnen. Jede Währung kann als Ausgangs-Währung gewählt werden. Schnell-Buttons und eigene Kurse in den Einstellungen.
+- **Verlauf:** Monats-Kurse von Dezember 2025 bis Dezember 2026 als Diagramme, inklusive Euro-Stärke-Index.
+- **Info:** Aktuelle Lage von Euro und US-Dollar in einfacher Sprache (Stand: 2. Dezember 2026).
 
-## Kursstand
-02.12.2026 (Middle-Market). Die Kurse sind gespeichert und werden nicht automatisch aktualisiert.
-
-## Technologie
-Eine einzige, eigenständige HTML-Datei (inline CSS und JavaScript, keine externen Abhängigkeiten).
+Die Kurse stehen vom 2. Dezember 2026 und sind in der App mit Datum angegeben.
