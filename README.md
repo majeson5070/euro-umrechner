@@ -6,7 +6,8 @@ Schneller Währungsrechner als einzelne HTML-Datei – ohne Installation, auch o
 - Umrechnen zwischen Euro (EUR), Pfund (GBP), US-Dollar (USD), Koreanischem Won (KRW) und Ghanaischem Cedi (GHS)
 - Frei wählbare Ausgangswährung
 - Quick-Buttons für häufige Beträge (1, 5, 10, 20, 50, 100)
-- Verlaufs-Charts: Kurs-Entwicklung des letzten Jahres pro Währung (Monatswerte)
+- Eigenes Verlauf-Sheet (Tab-Button): Kurs-Entwicklung des letzten Jahres pro Währung als Chart
+- Euro-Stärke-Index: Durchschnitt aller vier Kurse, normiert auf 100 = Dezember 2025
 - Kurse manuell anpassbar
 - Anzeige des Gültigkeitsdatums der Kurse
 
